@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalo Bangladesh - Your Ultimate Tournament Experience!</title>
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* General Body Styles */
+        body {
+            font-family: 'Poppins', sans-serif; /* Using Google Font */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #1a1a1a; /* Dark background */
+            color: #f0f0f0; /* Light text */
+            line-height: 1.6;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        /* Hero Section Styling */
+        .hero-section {
+            position: relative;
+            height: 100vh; /* Full viewport height */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #ffffff;
+            padding: 20px;
+            background: 
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), /* Dark overlay for text readability */
+                url('https://i.ibb.co/L5hYw0W/gamers-celebrating.jpg') no-repeat center center/cover; /* Replace with your desired background image URL */
+            background-attachment: fixed; /* Parallax effect */
+        }
+
+        /* Hero Content Styling */
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: rgba(0, 0, 0, 0.6); /* Slightly darker background for content */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 255, 0, 0.2); /* Greenish glow */
+        }
+
+        .main-headline {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            color: #00ff00; /* Bright green for headline */
+        }
+
+        .sub-headline {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            font-weight: 400;
+            color: #e0e0e0;
+        }
+
+        /* App Logo Styling */
+        .app-logo {
+            width: 150px; /* Adjust size as needed */
+            height: 150px;
+            border-radius: 25px; /* Slightly rounded corners */
+            margin-bottom: 30px;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.5); /* Glow effect for logo */
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .app-logo:hover {
+            transform: scale(1.05);
+        }
+
+        /* CTA Button Styling */
+        .cta-button {
+            display: inline-block;
+            background-color: #00ff00; /* Bright green button */
+            color: #1a1a1a;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.5em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 255, 0, 0.4);
+            margin-bottom: 15px;
+        }
+
+        .cta-button i {
+            margin-right: 10px;
+        }
+
+        .cta-button:hover {
+            background-color: #00e600;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 255, 0, 0.6);
+        }
+
+        .direct-download-link {
+            font-size: 0.9em;
+            color: #aaaaaa;
+            margin-top: 10px;
+        }
+
+        .direct-download-link a {
+            color: #00ff00;
+            text-decoration: none;
+            border-bottom: 1px dashed #00ff00;
+            transition: color 0.3s ease;
+        }
+
+        .direct-download-link a:hover {
+            color: #00e600;
+            border-bottom-color: #00e600;
+        }
+
+        /* Features Section Styling */
+        .features-section {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+            padding: 60px 20px;
+            background-color: #222222; /* Slightly different dark background */
+            gap: 30px; /* Space between feature items */
+        }
+
+        .feature-item {
+            flex: 1; /* Allows items to grow and shrink */
+            min-width: 280px; /* Minimum width before wrapping */
+            max-width: 350px; /* Maximum width for larger screens */
+            background-color: #2e2e2e;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0, 255, 0, 0.2); /* Subtle green border */
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 255, 0, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            color: #00ff00;
+            margin-bottom: 20px;
+        }
+
+        .feature-item h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .feature-item p {
+            font-size: 1em;
+            color: #cccccc;
+        }
+
+        /* Footer Styling */
+        .footer-section {
+            background-color: #111111;
+            color: #aaaaaa;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9em;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .main-headline {
+                font-size: 2.5em;
+            }
+
+            .sub-headline {
+                font-size: 1.2em;
+            }
+
+            .cta-button {
+                font-size: 1.3em;
+                padding: 15px 30px;
+            }
+
+            .hero-content {
+                padding: 30px;
+            }
+
+            .features-section {
+                flex-direction: column; /* Stack features vertically */
+                align-items: center;
+            }
+
+            .feature-item {
+                max-width: 90%; /* Allow features to take more width on small screens */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-headline {
+                font-size: 2em;
+            }
+
+            .sub-headline {
+                font-size: 1em;
+            }
+
+            .cta-button {
+                font-size: 1.1em;
+                padding: 12px 25px;
+            }
+
+            .hero-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1 class="main-headline">Khalo Bangladesh: Dominate Every Tournament!</h1>
+            <p class="sub-headline">Join the most thrilling mobile gaming tournaments in Bangladesh. Compete, win, and rise to glory!</p>
+            
+            <!-- App Logo -->
+            <img src="https://i.postimg.cc/9QQHTDP2/IMG-20251002-WA0001.jpg" alt="Khalo Bangladesh App Logo" class="app-logo">
+            
+            <!-- Call to Action Button -->
+            <a href="https://www.mediafire.com/file/fu3zimev8w8ixqu/Khalo+Bangladesh+.apk/file" class="cta-button" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-android"></i> Download for Android
+            </a>
+            <p class="direct-download-link">
+                or download directly from: <a href="https://www.mediafire.com/file/fu3zimev8w8ixqu/Khalo+Bangladesh+.apk/file" target="_blank" rel="noopener noreferrer">Mediafire</a>
+            </p>
+        </div>
+    </header>
+
+    <section class="features-section">
+        <div class="feature-item">
+            <i class="fas fa-trophy feature-icon"></i>
+            <h3>Compete & Win Prizes</h3>
+            <p>Showcase your skills and win amazing rewards.</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-shield-alt feature-icon"></i>
+            <h3>Secure & Fair Play</h3>
+            <p>Enjoy a trustworthy and transparent gaming environment.</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-users feature-icon"></i>
+            <h3>Join & Connect</h3>
+            <p>Connect with fellow gamers and build your community.</p>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <p>&copy; 2023 Khalo Bangladesh. All rights reserved.</p>
+        <!-- Optional: Add social media links here -->
+        <!-- <div class="social-links">
+            <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div> -->
+    </footer>
+</body>
+</html>
